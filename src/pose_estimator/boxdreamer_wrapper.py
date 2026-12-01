@@ -56,7 +56,7 @@ class BoxDreamerEstimator:
         ref_bundle: dict,
     ) -> CornerPrediction:
         """
-        TODO（胡世毅 - 阶段 3 核心任务）：
+        TODO（阶段 3 核心任务）：
         1. 按 detection.bbox_xyxy 裁剪并归一化查询图；
         2. 拼接 ref_bundle 中的 5 张参考图及其 8 通道参考热力图；
         3. 前向推理得到 (8, H, W) 热力图，提取每个通道的峰值坐标 (8, 2) 与峰值置信度 (8,)；
