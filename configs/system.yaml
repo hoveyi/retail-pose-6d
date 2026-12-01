@@ -1,0 +1,28 @@
+# 全局系统配置
+paths:
+  boxdreamer_repo: "E:/challenge-cup/BoxDreamer-main"
+  dust3r_path: "E:/challenge-cup/BoxDreamer-main/three/dust3r"
+  references_dir: "data/references"
+  outputs_dir: "data/outputs"
+
+detector:
+  weights: "yolov8n.pt"
+  conf_threshold: 0.35
+  imgsz: 640
+  device: 0  # 0 表示第一张 NVIDIA GPU，"cpu" 表示 CPU
+
+pose_estimator:
+  use_hf: true
+  hf_repo: "yyh929/BoxDreamer"
+  hf_filename: "BoxDreamer-vitb.safetensor"
+  num_ref_views: 5
+
+pnp_tracker:
+  min_corner_conf: 0.25         # 低于该置信度的被遮挡角点不参与 PnP
+  max_reproj_error_px: 15.0     # 超过该重投影误差（像素）的姿态判定为异常帧
+  ema_alpha: 0.35               # 时序指数滑动平均系数（越小越稳，越大响应越快）
+
+retail_rules:
+  max_tilt_deg: 25.0            # 倾斜角度超过 25° 触发“商品倾倒/放歪”报警
+  min_valid_depth_m: 0.15       # 有效深度下限（米）
+  max_valid_depth_m: 3.00       # 有效深度上限（米）

@@ -1,0 +1,9 @@
+# 默认相机内参模板（720p 经验值；请尽快运行 scripts/calibrate_camera.py 替换为真实标定值）
+image_width: 1280
+image_height: 720
+camera_matrix:
+  - [960.0, 0.0, 640.0]
+  - [0.0, 960.0, 360.0]
+  - [0.0, 0.0, 1.0]
+dist_coeffs: [0.0, 0.0, 0.0, 0.0, 0.0]
+calibrated: false

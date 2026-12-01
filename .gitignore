@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 模型权重与大文件
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.safetensor
+*.onnx
+*.engine
+
+# 数据与输出媒体文件
+data/videos/*
+data/outputs/*
+!data/videos/.gitkeep
+!data/outputs/.gitkeep
+!data/references/.gitkeep
+*.mp4
+*.avi
+*.mkv
+*.ply
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
